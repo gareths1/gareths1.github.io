@@ -18,17 +18,19 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Home
+title: Gareth Schoeffler
 email: gareth87@verizon.net
 description: >- # this means to ignore newlines until "baseurl:"
-  Personal website and portfolio of Gareth Schoeffler, a Computer Science and 
-  History student at the University of Maryland, Baltimore County. Explore my projects, 
+  Personal website and portfolio of Gareth Schoeffler, a Computer Science and
+  History student at the University of Maryland, Baltimore County. Explore my projects,
   technical experience, academic interests, and work in software development, IT, and research.
+  Currently focused on embedded systems and low-level software in C, C++, and Python,
+  and seeking Summer 2027 internships
 
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://gareths1.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 github_username:  gareths1
-linkedin_username:  gareth-schoeffler-b1840532a
+linkedin_username:  schoefflergareth
 
 # Build settings
 theme: minima
