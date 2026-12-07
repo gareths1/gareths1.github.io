@@ -4,6 +4,8 @@
 
 layout: home
 ---
+
+
 ## Hi, I'm Gareth Schoeffler
 
 I'm a fourth-year Computer Science and History student at the University of
