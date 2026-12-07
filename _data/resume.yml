@@ -60,7 +60,7 @@ projects:
     points:
       - "Implemented a thread-safe hospital monitor in C with POSIX threads, a mutex, and 2 condition variables, coordinating up to 16 desk (producer) and 16 doctor (consumer) threads over a bounded waiting room."
       - "Wrapped 4 custom Linux kernel system calls that queue patients in 5 priority mailboxes, using an atomic counter to detect any concurrent kernel access, on a custom kernel in a Debian QEMU virtual machine."
-      - "Prevented starvation with an aging-based re-triage pass that promotes long-waiting patients one level, and compared per-level wait times across 300-patient shifts with and without it."
+      -       - "Added an aging-based re-triage pass that promotes long-waiting patients one level, cutting lowest-priority average wait from 81.0 to 40.4 admissions across 300-patient shifts."
   - title: "The Daily Waddle"
     url: "/daily-waddle/"
     context: "Personal Project | Python, FastAPI, SQL, SQLite"
