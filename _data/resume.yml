@@ -6,113 +6,92 @@ tagline: "Computer Science and History student at UMBC"
 email: "gareth87@verizon.net"
 location: "Catonsville, MD"
 # phone: "(410) 259-7838"   # uncomment only if you want it public
+linkedin: "https://www.linkedin.com/in/schoefflergareth/"
+github: "https://github.com/gareths1"
+pdf: "/assets/Gareth_Schoeffler_Resume.pdf"
 
 education:
   school: "University of Maryland, Baltimore County"
   city: "Baltimore, MD"
   graduation: "Expected December 2027"
   degrees:
-    - "Bachelor of Arts, History"
-    - "Bachelor of Science, Computer Science"
+    - "Bachelor of Science in Computer Science"
+    - "Bachelor of Arts in History"
     - "Minor in Ancient Studies"
-  gpa: "3.863"
+  gpa: "3.86/4.00"
   honors:
     - "Honors College"
     - "President's List: Fall 2023, Fall 2024, Spring 2025, Spring 2026"
     - "Dean's List: Fall 2023 to present"
 
 skills:
-  - category: "Hardware"
+  - category: "Languages"
     items:
-      - "Computer architecture and digital circuit design (Logisim, MATLAB Simulink)"
-      - "Raspberry Pi: embedded Linux, GPIO and peripheral interfacing (C, Python)"
-  - category: "Operating Systems"
+      - "C, C++, Python, SQL"
+  - category: "Frameworks and Libraries"
     items:
-      - "Windows 10/11"
-      - "Linux (Ubuntu, Debian)"
-  - category: "Programming"
+      - "POSIX threads (pthreads), FastAPI, SQLAlchemy (async), discord.py"
+  - category: "Embedded"
     items:
-      - "C++, C, Python, Assembly, SQL, HTML, Javascript, Haskell (functional programming)"
-      - "Algorithms and data structures"
-  - category: "Software"
+      - "Raspberry Pi, embedded Linux, GPIO and peripheral interfacing"
+  - category: "Tools and Platforms"
     items:
-      - "VS Code, PyCharm, Jupyter Notebook"
-      - "Microsoft Office (Word, PowerPoint, Excel)"
-      - "JD Edwards (JDE)"
-      - "API development"
-  - category: "Other"
-    items:
-      - "Technical troubleshooting for hardware, software, and networks"
-      - "On-site tech setup and equipment support"
-      - "Computer and printer repair"
-      - "Problem-solving and analytical skills"
-      - "Focused research"
-      - "Written content tailored to diverse audiences and purposes"
-      - "Independent and collaborative project work"
-      - "Team leadership"
-
-projects:
-
-  - title: "The Daily Waddle: REST API and Discord Bot"
-    points:
-      - "Built a read-only REST API (Python, FastAPI, async SQLAlchemy/SQLite) for 18 penguin species and a Discord bot (discord.py) that posts daily rich embeds from it."
-
-  - title: "Pipelined UMBC Power Processor"
-    points:
-      - "Engineered a pipelined general-purpose processor, creating components including an ALU, register file, 8-bit register, and a decoder."
-      - "Connected the data path and control logic so the processor could correctly run instructions and move data efficiently."
-    # url: "https://github.com/your-username/your-repo"
-  - title: "Browser History Simulator"
-    points:
-      - "Created custom stack and queue operations using dynamically allocated linked lists in C++, ensuring efficient memory management and preventing leaks."
-      - "Used the custom stack and queue operations to build the simulator, with unit tests to ensure reliability in a Linux environment."
-  - title: "Library Database"
-    points:
-      - "Implemented a C++ library database using dynamic memory allocation and skew trees to efficiently manage and search hundreds of books by title and content."
+      - "Linux (Debian), QEMU, Valgrind, VS Code, Logisim, SQLite, JD Edwards, Oracle BI Publisher"
 
 employment:
   - role: "Associate Specialist, Business Analyst"
     org: "Stanley Black & Decker"
     dates: "June 2026 to August 2026"
     points:
-      - "Analyzed Order-to-Cash (OTC) and Procure-to-Pay (PTP) processes in JD Edwards (JDE) to identify pain points and recommended 3 solutions."
-      - "Evaluated usage of shipping software to increase OTC efficiency at 7 plants."
-      - "Converted 2 forms and reports from Formscape to BI Publisher to reduce company risk."
+      - "Analyzed Order-to-Cash and Procure-to-Pay processes in JD Edwards (JDE) and recommended 3 solutions."
+      - "Evaluated shipping software usage across 7 plants to find ways to improve Order-to-Cash efficiency."
+      - "Migrated 2 forms and reports from legacy Formscape to Oracle BI Publisher to fix data-mapping issues."
       - "Led the backlog of open and in-progress IT support tickets, resolving 44 tickets."
   - role: "IT Intern"
     org: "Smithsonian Folklife Festival"
     dates: "May 2025 to July 2025"
     points:
-      - "Provided IT services and support for the festival, including setting up and servicing computers and printers and setting up private networks."
-  - role: "Cook"
-    org: "JL Hospitality at Merriweather Post Pavilion"
-    dates: "April 2025 to present"
+      - "Set up and configured 50+ computers and printers, plus private networks, to support festival operations."
+
+projects:
+  - title: "ER Shift Scheduler"
+    context: "UMBC CMSC 421 | C, pthreads, QEMU, Debian"
+    dates: "November 2026"
     points:
-      - "Prepare and cook high-volume food items including fried chicken tenders, fries, and grilled burgers for large-scale events."
-  - role: "Crazy Creator"
-    org: "Crazy Mason Milkshake Bar, Old Ellicott City"
-    dates: "July 2022 to July 2025"
+      - "Implemented a thread-safe hospital monitor in C with POSIX threads, a mutex, and 2 condition variables, coordinating up to 16 desk (producer) and 16 doctor (consumer) threads over a bounded waiting room."
+      - "Wrapped 4 custom Linux kernel system calls that queue patients in 5 priority mailboxes, using an atomic counter to detect any concurrent kernel access, on a custom kernel in a Debian QEMU virtual machine."
+      - "Prevented starvation with an aging-based re-triage pass that promotes long-waiting patients one level, and compared per-level wait times across 300-patient shifts with and without it."
+  - title: "The Daily Waddle"
+    url: "/daily-waddle/"
+    context: "Personal Project | Python, FastAPI, SQL, SQLite"
+    dates: "October 2026"
     points:
-      - "Made milkshakes for over 100 customers per shift while maintaining high standards of customer service during high-volume weekends."
-  - role: "Hockey Referee"
-    org: "Southeastern Hockey Officials Association (SHOA)"
-    dates: "August 2021 to August 2023"
+      - "Built a REST API for 18 penguin species in VS Code with Python, FastAPI, SQLAlchemy, and SQL on SQLite."
+      - "Hosted the API on a personal website and built a discord.py bot that posts daily penguin profiles."
+  - title: "Traffic Light Simulator"
+    context: "Personal Project | C, Python, Raspberry Pi"
+    dates: "September 2026"
     points:
-      - "Enforced the rules of hockey and promoted a safe playing environment during youth hockey games."
+      - "Programmed a traffic light state machine with timed cycles in C and Python on embedded Linux."
+      - "Interfaced LEDs, a crosswalk button and alert, and a car sensor through GPIO to change the cycle on demand."
+  - title: "Pipelined Processor"
+    context: "UMBC CMSC 411 | Logisim"
+    dates: "January 2026 to May 2026"
+    points:
+      - "Designed a 16-instruction pipelined processor in Logisim with an ALU, register file, registers, and decoder."
+      - "Integrated the datapath and control logic, verifying execution with a test program computing x = x + x²."
+  - title: "Browser History Simulator"
+    context: "UMBC CMSC 202 | C++, Linux, Valgrind"
+    dates: "November 2024"
+    points:
+      - "Built a browser history simulator on C++ linked-list stacks and queues, passing 300+ unit tests and Valgrind."
 
 extracurriculars:
-  - title: "Google Certification in IT Support"
+  - title: "UMBC Ice Hockey Executive Board, Vice President"
+    dates: "April 2026 to present"
+    points:
+      - "Lead operations, events, and recruitment for the ACCHL club team; ran fundraisers as Social Chair."
+  - title: "Google IT Support Professional Certificate"
     dates: "May 2026"
-  - title: "Google Certification in Digital Marketing & E-commerce"
-    dates: "April 2026"
-  - title: "UMBC Club Hockey"
-    dates: "September 2023 to present"
-    points:
-      - "Member of the UMBC Club Hockey team competing in the ACCHL."
-  - title: "UMBC Ice Hockey Executive Board"
-    dates: "November 2025 to present"
-    points:
-      - "Vice President (April 2026 to present): supporting team operations, coordinating events and communications, and promoting team engagement and recruitment."
-      - "Social Chair (November 2025 to April 2026): organized fundraisers and outreach events."
-  - title: "Open Water Diving Certification"
-    dates: "May 2024"
+
+
