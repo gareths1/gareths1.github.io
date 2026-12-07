@@ -76,15 +76,30 @@ A searchable database of over 300 books.
 
 **Tech:** C++, skew trees · **Role:** Individual course project
 
-### C Shell
-A simple command-line shell written in C, with its own command parsing and
-built-in commands.
+### Simple Shell
+*UMBC CMSC 421 (Operating Systems) · September 2026*
 
-- Command history and reading from the Linux `/proc` file system
-- Environment variable expansion and quoted arguments
-- Runs programs by creating processes with `fork()` and `execvp()`
+A command-line shell, like a small version of bash, written in C. It reads
+commands, runs each program in its own process, and adds a few commands of
+its own.
 
-**Tech:** C, Linux · **Role:** Solo developer
+- Accepts input of any length by reading it into memory that grows as needed
+- Runs programs by name, absolute path, or relative path, creating a new
+  process for each with `fork()`, an `exec` call, and `waitpid()`
+- Built-in commands: `exit`, `history` (the last 10 commands, saved to a
+  `.421history` file), and `procread`, which reads system information from
+  the Linux `/proc` file system
+- Handles bad input without crashing: unknown commands, quoted command names,
+  wrong argument counts, and invalid `procread` paths each print a clear error
+- Checked with Valgrind for memory leaks
+
+![Simple Shell running system commands and built-ins](/assets/images/shell-demo.png)
+
+![Error handling for bad commands and procread arguments](/assets/images/shell-errors.png)
+
+![Valgrind leak check after a full session](/assets/images/shell-valgrind.png)
+
+**Tech:** C, Linux, POSIX processes, Valgrind · **Role:** Individual course project
 
 ## Hardware
 
