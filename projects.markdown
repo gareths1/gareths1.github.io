@@ -4,7 +4,8 @@ title: Projects
 permalink: /projects/
 ---
 
-A selection of software and hardware projects. Source code is on
+A selection of my software and hardware projects. Course projects show the
+design and results only, not solution code. Personal project code is on
 [GitHub](https://github.com/gareths1).
 
 ## Software
@@ -84,16 +85,18 @@ built-in commands.
 ### Raspberry Pi Traffic Light Simulator
 *Personal project · September 2026*
 
-A traffic light simulator running on a Raspberry Pi.
+A traffic light simulator running on a Raspberry Pi, written as a state
+machine that cycles through red, yellow, and green on set timings.
 
-- Controlled through GPIO under embedded Linux
-- Cycles through red, yellow, and green on set timings, and responds to
-  pedestrian and crosswalk buttons that interrupt the cycle so people can
-  cross
-- The hardest part was wiring the LEDs and buttons to the GPIO pins and
-  learning the GPIO libraries to control them
+- Programmed the state machine with timed cycles in C and Python on embedded
+  Linux
+- Wired LEDs, a crosswalk button and alert, and a car-detection sensor to the
+  Raspberry Pi's GPIO pins, so a button press or a detected car changes the
+  cycle on demand
+- The hardest part was the wiring and learning the GPIO libraries to control
+  each part
 
-**Tech:** Raspberry Pi, C, Python, GPIO · **Role:** Solo developer
+**Tech:** Raspberry Pi, C, Python, GPIO, embedded Linux · **Role:** Solo developer
 
 ### Pipelined Processor
 *UMBC CMSC 411 (Computer Architecture) · January 2026 to May 2026*
