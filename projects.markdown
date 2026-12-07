@@ -15,10 +15,9 @@ that posts a daily penguin.
 
 - Endpoints for all species, lookup by species, a random penguin, and a
   "penguin of the day" that is the same for everyone on a given date
-- [One sentence on the bot, e.g. posts the daily penguin to Discord/Bluesky]
-- [One sentence on a challenge you solved, e.g. making the daily pick deterministic by date]
+- Posts the daily penguin to Discord
 
-**Tech:** Python, FastAPI, [SQLite/MongoDB] · [Source](https://github.com/gareths1/REPO-NAME)
+**Tech:** Python, FastAPI, SQLite · [Source]((https://github.com/gareths1/daily-waddle))
 
 ### Browser History Simulator
 A browser history simulator built on custom stack and queue implementations
