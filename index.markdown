@@ -2,11 +2,9 @@
 # Feel free to add content and custom Front Matter to this file.
 # To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 
+title: Hi, I'm Gareth Schoeffler
 layout: home
 ---
-
-
-## Hi, I'm Gareth Schoeffler
 
 I'm a fourth-year Computer Science and History student at the University of
 Maryland, Baltimore County (UMBC), graduating in December 2027. I'm interested
