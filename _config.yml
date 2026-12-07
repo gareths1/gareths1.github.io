@@ -24,8 +24,7 @@ description: >- # this means to ignore newlines until "baseurl:"
   Personal website and portfolio of Gareth Schoeffler, a Computer Science and
   History student at the University of Maryland, Baltimore County. Explore my projects,
   technical experience, academic interests, and work in software development, IT, and research.
-  Currently focused on embedded systems and low-level software in C, C++, and Python,
-  and seeking Summer 2027 internships
+  Currently focused on embedded software in C, C++, and Python.
 
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://gareths1.github.io" # the base hostname & protocol for your site, e.g. http://example.com
