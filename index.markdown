@@ -3,7 +3,6 @@
 # To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 
 layout: home
-title: Welcome!
 ---
 ## Hi, I'm Gareth Schoeffler
 
@@ -14,7 +13,7 @@ hardware, from Linux kernel system calls to GPIO on a Raspberry Pi.
 
 ## Explore
 
-- [About me](/about/): : my background, interests, and the work I want to do
+- [About me](/about/): my background, interests, and the work I want to do
 - [Projects](/projects/): software and hardware I've built
 - [Resume](/resume/): my education and experience
 - [The Daily Waddle](/waddle/)
@@ -22,5 +21,5 @@ hardware, from Linux kernel system calls to GPIO on a Raspberry Pi.
 ## Find me online
 
 - [GitHub](https://github.com/gareths1)
-- [LinkedIn](https://www.linkedin.com/in/gareth-schoeffler-b1840532a)
+- [LinkedIn](https://www.linkedin.com/in/schoefflergareth/)
 - [Email me](mailto:gareth87@verizon.net)
