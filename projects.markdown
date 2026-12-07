@@ -52,9 +52,9 @@ Tech: C, Linux
 A stoplight simulator running on a Raspberry Pi.
 
 - Controlled through GPIO under embedded Linux
-- [One or two sentences on what it does, e.g. timing cycles, a pedestrian button]
+- Cycles through red, yellow, and green on set timings, and responds to pedestrian and crosswalk buttons that interrupt the cycle so people can cross. The hardest part was wiring the LEDs and buttons to the GPIO pins and learning the GPIO libraries to control them.
 
-**Tech:** Raspberry Pi, [Python]
+**Tech:** Raspberry Pi, Python, GPIO
 
 ### Pipelined UMBC Power Processor
 A pipelined general-purpose processor designed in MATLAB Simulink.
