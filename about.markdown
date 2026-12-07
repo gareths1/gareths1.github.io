@@ -11,12 +11,15 @@ I'm a fourth-year student at the University of Maryland, Baltimore County
 in History, with a minor in Ancient Studies. I'm graduating in December 2027
 with a 3.86 GPA and am a member of the Honors College.
 
-## What I'm looking for
+## What I want to do
 
-I want to work on embedded systems and low-level software, where code has to
-be correct and reliable because it runs on real hardware. I'm looking for
-embedded or systems software internships for Summer 2027, and I'm especially
-interested in drones and aerospace.
+I want to build embedded software: code that runs directly on hardware, where
+it has to be correct, efficient, and reliable. My projects have taken me from
+wiring LEDs and buttons to a Raspberry Pi's GPIO pins, to writing Linux kernel
+system calls and multithreaded C, to designing a pipelined processor at the
+circuit level. I'm most interested in work that connects software to the
+hardware underneath it, such as firmware, device interfacing, real-time and
+concurrent systems, and testing that proves the code holds up under load.
 
 ## What I do
 
