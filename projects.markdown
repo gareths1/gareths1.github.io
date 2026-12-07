@@ -89,9 +89,9 @@ its own.
 - Built-in commands: `exit`, `history` (the last 10 commands, saved to a
   `.421history` file), and `procread`, which reads system information from
   the Linux `/proc` file system
+- Expands environment variables such as `$USER` in arguments
 - Handles bad input without crashing: unknown commands, quoted command names,
   wrong argument counts, and invalid `procread` paths each print a clear error
-- Checked with Valgrind for memory leaks
 
 ![Simple Shell running system commands and built-ins](/assets/images/shell-demo.png)
 
