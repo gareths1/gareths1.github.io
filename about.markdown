@@ -21,6 +21,8 @@ circuit level. I'm most interested in work that connects software to the
 hardware underneath it, such as firmware, device interfacing, real-time and
 concurrent systems, and testing that proves the code holds up under load.
 
+I'm looking for opportunities in embedded software engineering, especially firmware and systems work.
+
 ## What I do
 
 - **Systems programming:** I work mainly in C, C++, and Python on Linux. For
