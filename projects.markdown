@@ -22,12 +22,18 @@ corrupting data or freezing.
   doctor threads share a bounded waiting room, using POSIX threads, a mutex,
   and two condition variables
 - Used 4 custom Linux kernel system calls to queue patients in 5 priority
-  levels, on a custom kernel running in a Debian virtual machine under QEMU
+  levels (ESI 1 to 5), on a custom kernel running in a Debian virtual machine
+  under QEMU
 - Fixed early deadlocks by rechecking each condition in a loop after every
   wake-up and making sure every state change signaled the waiting threads
-- Added an aging step that bumps long-waiting patients up one priority level.
-  In 300-patient runs, low-priority patients starved without it and were all
-  seen with it
+- Added a re-triage step that bumps long-waiting patients up one priority
+  level. In 300-patient shifts, it cut the lowest-priority patients' average
+  wait from 81.0 to 40.4 admissions and their longest wait from 113 to 50,
+  while the most urgent patients were barely affected
+
+![A short shift: two doctors treat 20 patients, and re-triaged patients show both their arrival and final priority](/assets/images/er-shift-run.png)
+
+![Two 300-patient shifts, without re-triage (top) and with it (bottom)](/assets/images/er-shift-retriage.png)
 
 **Tech:** C, POSIX threads, Linux kernel, QEMU, Debian · **Role:** Individual course project
 
