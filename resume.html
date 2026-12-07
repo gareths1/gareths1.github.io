@@ -15,7 +15,10 @@ permalink: /resume/
       <a href="mailto:{{ r.email }}">{{ r.email }}</a>
       {% if r.phone %}<span>{{ r.phone }}</span>{% endif %}
       <span>{{ r.location }}</span>
+      {% if r.linkedin %}<a href="{{ r.linkedin }}">LinkedIn</a>{% endif %}
+      {% if r.github %}<a href="{{ r.github }}">GitHub</a>{% endif %}
     </p>
+    {% if r.pdf %}<p class="resume-contact"><a href="{{ r.pdf | relative_url }}">Download my resume (PDF)</a></p>{% endif %}
   </header>
 
   <section>
@@ -35,7 +38,7 @@ permalink: /resume/
   </section>
 
   <section>
-    <h2>Employment</h2>
+    <h2>Experience</h2>
     {% for job in r.employment %}
     <div class="entry">
       <div class="entry-head">
@@ -54,7 +57,8 @@ permalink: /resume/
     {% for proj in r.projects %}
     <div class="entry">
       <div class="entry-head">
-        <h3>{% if proj.url %}<a href="{{ proj.url }}">{{ proj.title }}</a>{% else %}{{ proj.title }}{% endif %}</h3>
+        <h3>{% if proj.url %}<a href="{{ proj.url }}">{{ proj.title }}</a>{% else %}{{ proj.title }}{% endif %}{% if proj.context %} <span class="dates">| {{ proj.context }}</span>{% endif %}</h3>
+        {% if proj.dates %}<span class="dates">{{ proj.dates }}</span>{% endif %}
       </div>
       <ul>
         {% for p in proj.points %}<li>{{ p }}</li>{% endfor %}
@@ -78,7 +82,7 @@ permalink: /resume/
   </section>
 
   <section>
-    <h2>Extracurriculars and Certifications</h2>
+    <h2>Leadership and Certifications</h2>
     {% for e in r.extracurriculars %}
     <div class="entry">
       <div class="entry-head">
