@@ -7,12 +7,14 @@ title: Welcome!
 ---
 ## Hi, I'm Gareth Schoeffler
 
-Welcome to my site! I'm a Computer Science and History student at UMBC who
-enjoys building software and hardware projects. Take a look around.
+I'm a fourth-year Computer Science and History student at the University of
+Maryland, Baltimore County (UMBC), graduating in December 2027. I'm interested
+in embedded systems and low-level software: code that runs close to the
+hardware, from Linux kernel system calls to GPIO on a Raspberry Pi.
 
 ## Explore
 
-- [About me](/about/): who I am and what I do
+- [About me](/about/): : my background, interests, and the work I want to do
 - [Projects](/projects/): software and hardware I've built
 - [Resume](/resume/): my education and experience
 - [The Daily Waddle](/waddle/)
